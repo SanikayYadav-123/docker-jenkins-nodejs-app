@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_HOST_IP = '172.31.31.253'
+        DOCKER_HOST_IP = '172.31.6.5'
         APP_DIR = '/home/ec2-user/nodejs-app'
         IMAGE_NAME = 'taskflow-nodejs'
         CONTAINER_NAME = 'taskflow-app'
